@@ -14,4 +14,4 @@ The packages are unsigned. Clean-machine installation and physical second-monito
 
 Still pending: explorer drag-and-drop restructuring, drop-to-create smart references, tab colors, folder icons, configurable colored tag/category pills and an in-application source browser. External links currently use a native confirmation and the system browser. Existing move controls do not rewrite document links.
 
-See README.md, BUILD-STATUS.md and docs/WORKSPACE.md for actual checks and limits. GitHub Actions verifies the committed source and extracted Windows ZIP before publishing these downloads.
+See the public README for features and limitations. The private Windows build pipeline verifies source checks, collaboration and the extracted ZIP before downloads are published.
